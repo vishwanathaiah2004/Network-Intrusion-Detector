@@ -43,51 +43,26 @@ Each model is implemented in a separate Jupyter notebook.
 
 ## ⚙️ Setup Instructions
 
+Clone the repository:
+
 ```bash
 git clone https://github.com/Shivam2Goyal/Network-Intrusion-Detector.git
 cd Network-Intrusion-Detector
+```
+Install dependencies:
+
+If requirements.txt is available:
+```bash
 pip install -r requirements.txt
-If requirements.txt is missing:
-
-bash
-Copy
-Edit
+```
+If requirements.txt is missing, install required packages manually:
+```bash
 pip install numpy pandas scikit-learn matplotlib seaborn xgboost tensorflow
-🧪 Running the Models
-Use Jupyter to explore and run the models:
-
-bash
-Copy
-Edit
+```
+Run Jupyter Notebook:
+```bash
 jupyter notebook
-Open any notebook from the /notebooks folder to train and evaluate individual models.
+```
 
-📈 Example Output
-Typical metrics displayed:
 
-✅ Accuracy
-
-✅ Precision, Recall, F1-Score
-
-✅ Confusion Matrix
-
-Sample:
-
-mathematica
-Copy
-Edit
-Random Forest Accuracy: ~98%
-🙌 Contributing
-Pull requests are welcome! You can contribute by:
-
-Improving preprocessing
-
-Adding new models
-
-Optimizing hyperparameters
-
-Enhancing visualizations
-
-📄 License
-This project is licensed under the MIT License.
 
